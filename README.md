@@ -4,4 +4,4 @@
 
 Controlled test environment for PID controller development and learning.
 
-If you are interested in the cad files to build one of these contact me at <the address on github.com/corbinpro>
+If you are interested in the cad files to build one of these open an issue on this repository
